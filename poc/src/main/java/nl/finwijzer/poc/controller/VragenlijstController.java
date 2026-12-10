@@ -1,5 +1,7 @@
-package nl.finwijzer.poc;
+package nl.finwijzer.poc.controller;
 
+import nl.finwijzer.poc.model.Vraag;
+import nl.finwijzer.poc.repository.ContentRepository;
 import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -9,11 +11,11 @@ import java.util.List;
 @RestController
 @RequestMapping("/api")
 @CrossOrigin(origins = "http://localhost:5173")
-public class VraagController {
+public class VragenlijstController {
 
-    private final VraagRepository vragen;
+    private final ContentRepository vragen;
 
-    public VraagController(VraagRepository vragen) {
+    public VragenlijstController(ContentRepository vragen) {
         this.vragen = vragen;
     }
 

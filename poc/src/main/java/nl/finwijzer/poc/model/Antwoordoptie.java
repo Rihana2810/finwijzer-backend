@@ -1,4 +1,4 @@
-package nl.finwijzer.poc;
+package nl.finwijzer.poc.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.Entity;

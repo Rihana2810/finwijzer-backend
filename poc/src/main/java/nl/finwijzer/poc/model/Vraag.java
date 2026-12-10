@@ -1,10 +1,11 @@
-package nl.finwijzer.poc;
+package nl.finwijzer.poc.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.OneToMany;
+
 import java.util.List;
 @Entity
 public class Vraag {
