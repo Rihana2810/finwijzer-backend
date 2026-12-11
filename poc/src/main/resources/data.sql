@@ -1,5 +1,3 @@
--- Finwijzer testdata. Bron: Content Finwijzer (stand 8 december 2026). Controleer bedragen voor gebruik.
--- Veilig opnieuw te draaien: bestaande rijen worden overgeslagen.
 
 -- Onderwerpen
 INSERT INTO onderwerp (id, naam) VALUES (1, 'Algemeen') ON CONFLICT (id) DO NOTHING;
@@ -17,7 +15,7 @@ INSERT INTO instantie (id, naam, website_url) VALUES (5, 'Je gemeente', 'https:/
 INSERT INTO instantie (id, naam, website_url) VALUES (6, 'Je gemeente', 'https://www.rijksoverheid.nl/vraag-en-antwoord/schulden/schuldhulpverlening-aanvragen') ON CONFLICT (id) DO NOTHING;
 INSERT INTO instantie (id, naam, website_url) VALUES (7, 'Je schuldeiser of de Belastingdienst', 'https://www.rijksoverheid.nl/vraag-en-antwoord/schulden/hoe-tref-ik-een-betalingsregeling-met-mijn-schuldeisers') ON CONFLICT (id) DO NOTHING;
 
--- Vragen en antwoordopties (antwoordoptie-id = vraagnummer * 10 + positie, bv. V3.A = 31)
+-- Vragen en antwoordopties 
 INSERT INTO vraag (id, tekst, volgorde) VALUES (1, 'Wat is jouw huidige financiële situatie?', 1) ON CONFLICT (id) DO NOTHING;
 INSERT INTO antwoordoptie (id, tekst, vraag_id) VALUES (11, 'Ik heb schulden', 1) ON CONFLICT (id) DO NOTHING;
 INSERT INTO antwoordoptie (id, tekst, vraag_id) VALUES (12, 'Ik kom elke maand krap uit', 1) ON CONFLICT (id) DO NOTHING;
